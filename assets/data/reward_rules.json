@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "xp_per_cycle": {"daily": 15, "weekly": 100, "monthly": 430},
+  "stage_thresholds": {"growth": 400, "adult": 1200},
+  "grace_days": {"daily": 1, "weekly": 2, "monthly": 3}
+}
